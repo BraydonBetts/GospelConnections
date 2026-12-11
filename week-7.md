@@ -1,0 +1,3 @@
+My testimony of the gospel influences how I use technology by reminding me that I have a responsibility. Technology is an amazing tool, but we use it to replace true joy. Technology solve problems, and make life easier, but it can also be misused in so many ways. I also believe I should continue learning and use tools like AI in a way that helps me grow instead of doing all the thinking for me.
+
+My testimony also influences how I want to act in the workplace. I believe principles like honesty even when it is hard to admit I do something wrong. I want to be someone people can depend on and help others. Every job enviroment can be stressful. I want to manage my stress and not put my own feelings above others. 
